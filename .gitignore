@@ -1,0 +1,21 @@
+# Binaries
+dns6-filter-private
+dns6-filter-private-*
+
+# Test binaries
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
